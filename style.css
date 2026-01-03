@@ -1,0 +1,697 @@
+@font-face {
+    font-family: "poppins";
+    src: url(./fonts/Poppins-Regular.ttf);
+}
+
+body {
+    overflow-x: hidden !important;
+    font-family: "poppins" !important;
+}
+
+/* Navbar general styling */
+.custom-navbar {
+    font-family: "poppins";
+    z-index: 1050;
+}
+
+/* Nav links styling */
+.navbar-nav .nav-link {
+    color: #1a1a1a !important;
+    font-weight: 500;
+    font-size: 16px;
+    padding: 0.5rem 1.2rem !important;
+    transition: color 0.3s ease;
+}
+
+/* Home Active Link Color */
+.navbar-nav .nav-link.active {
+    color: #1090CB !important;
+}
+
+/* THE DOT INDICATOR */
+.nav-dot {
+    position: relative;
+}
+
+.nav-dot::before {
+    content: "";
+    position: absolute;
+    top: -2px;
+    left: 18px;
+    width: 6px;
+    height: 6px;
+    background-color: #00d1c1;
+    border-radius: 50%;
+}
+
+/* Contact Us Button Styling */
+.btn-contact-nav {
+    background-color: #1090CB;
+    color: white;
+    border-radius: 8px;
+    padding: 15px 28px !important;
+    font-weight: 500;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-contact-nav:hover {
+    background-color: white;
+    color: #1a1a1a;
+    box-shadow: 0 4px 12px rgba(26, 153, 213, 0.2);
+    border: 1px solid #1a99d5;
+}
+
+
+
+
+
+
+
+/* Hero Section */
+
+.hero-section {
+    background-color: #E8F4FA;
+    position: relative;
+    overflow: visible !important;
+}
+
+.patch {
+    position: absolute;
+    z-index: 1;
+}
+
+/* Green Patch*/
+.patch-left-outside {
+    top: 300px;
+    width: 55px;
+    z-index: 0;
+}
+
+/* BLue Patch*/
+.patch-right-outside {
+    top: 15%;
+    right: -10px;
+    width: 50px;
+}
+
+.hero-title {
+    color: #1a1a1a;
+    line-height: 1.2;
+}
+
+.hero-text {
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 500px;
+}
+
+/* Buttons */
+.btn-primary-custom {
+    background-color: #1a99d5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.btn-primary-custom:hover {
+    background-color: white;
+    color: #1090CB;
+    border: 1px solid #1090CB;
+}
+
+.btn-outline-custom {
+    border: 1px solid #1a99d5;
+    color: #1a99d5;
+    background: white;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.btn-outline-custom:hover {
+    background-color: #157fb3;
+    color: #ffffff;
+}
+
+
+.hero-main-img {
+    max-height: 655px;
+    object-fit: contain;
+}
+
+
+
+
+
+/* After Hero Section */
+
+.services-info-section {
+    padding-top: 100px;
+    background-color: #ffffff;
+}
+
+.icon-box {
+    width: 60px;
+    height: 60px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.icon-box img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+
+
+/* Icons Back Colors */
+.bg-purple-light {
+    background-color: #EFEAFF;
+}
+
+.bg-green-light {
+    background-color: #ECFFDA;
+}
+
+.bg-blue-light {
+    background-color: #DAE6FF;
+}
+
+.bg-orange-light {
+    background-color: #FFE5DA;
+}
+
+
+.main-heading {
+    font-size: 32px;
+    color: #1a1a1a;
+}
+
+.secondary-text {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+
+
+
+/* Third Section Container */
+
+.workflow-section {
+    position: relative;
+    padding: 120px 0;
+    overflow: hidden;
+}
+
+.workflow-row {
+    margin-bottom: 180px;
+    position: relative;
+}
+
+
+/* Content Styling */
+.icon-circle {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Colors */
+.bg-cyan {
+    background-color: #08D3BB;
+}
+
+.bg-blue {
+    background-color: #1090CB;
+}
+
+.bg-purple {
+    background-color: #9208D3;
+}
+
+
+.text-cyan {
+    color: #08D3BB;
+}
+
+.text-blue {
+    color: #1090CB;
+}
+
+.text-purple {
+    color: #9208D3;
+}
+
+.small-text {
+    font-size: 14px;
+    color: #333;
+}
+
+.main-mockup {
+    max-width: 100%;
+    height: auto;
+}
+
+
+
+
+/* Fourth Section */
+
+.info-cards-section {
+    background-color: #fdfdfd;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+}
+
+
+/* Common Card Styling */
+.custom-card {
+    border-radius: 30px;
+    height: 100%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    padding: 4.5rem !important;
+}
+
+.custom-card:hover {
+    transform: translateY(-10px);
+}
+
+/* Light Card Specific */
+.light-card {
+    background-color: #f4f4f4;
+    color: #1a1a1a;
+}
+
+.light-card p {
+    font-size: 15px;
+}
+
+/* Blue Card Specific */
+.blue-card {
+    background-color: #1090CB;
+    box-shadow: 0 15px 35px rgba(26, 153, 213, 0.3);
+}
+
+.blue-card p {
+    color: rgba(255, 255, 255, 0.808) !important;
+    font-size: 15px;
+}
+
+
+/* Bell Position*/
+.bell-wrapper {
+    position: absolute;
+    top: -55px;
+    right: 60px;
+    z-index: 3;
+}
+
+.floating-bell {
+    width: 110px;
+    filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.2));
+    animation: swing 3s infinite ease-in-out;
+}
+
+/* Buttons */
+/* --- Left Card Button (Blue Button) --- */
+.btn-blue-custom {
+    background-color: #1090CB;
+    color: white !important;
+    border-radius: 10px;
+    padding: 12px 30px;
+    font-weight: 500;
+    border: 2px solid #1a99d5;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-blue-custom:hover {
+    background-color: transparent;
+    color: #1a99d5 !important;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(26, 153, 213, 0.3);
+    border: 1px solid #1090CB;
+}
+
+/* --- Right Card Button (White Button) --- */
+.btn-white-custom {
+    background-color: white;
+    color: #1090CB !important;
+    border-radius: 10px;
+    padding: 12px 30px;
+    font-weight: 500;
+    border: 1px solid white;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-white-custom:hover {
+    background-color: #0097e2;
+    color: white !important;
+    border-color: #1090CB;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    border: 1px solid white;
+}
+
+
+
+/* Fifth Section */
+
+/* --- Company Logos Styling --- */
+
+.partner-logo {
+    max-width: 160px;
+    height: auto;
+
+}
+
+.newsletter-area {
+    background-color: #e9f5fc;
+    min-height: 400px;
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+    margin-top: 50px !important;
+}
+
+.floating-icon {
+    position: absolute;
+    width: 90px;
+    z-index: 1;
+}
+
+.star-pos {
+    top: -45px;
+    left: 11%;
+}
+
+.purple-pos {
+    top: 20%;
+    right: 25%;
+}
+
+.subscription-form {
+    background: white;
+    padding: 8px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.subscription-form .form-control {
+    border: none;
+    padding: 15px 25px;
+    font-size: 16px;
+    box-shadow: none;
+}
+
+.subscription-form .form-control:focus {
+    background-color: transparent;
+}
+
+.btn-subscribe {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 10px 40px;
+    font-weight: 600;
+    border-radius: 8px;
+    letter-spacing: 1px;
+    transition: background 0.3s;
+}
+
+.btn-subscribe:hover {
+    background-color: #333333;
+    color: #ffffff;
+}
+
+
+.newsletter-area h2 {
+    margin-top: 120px !important;
+}
+
+.newsletter-area .row {
+    margin-top: 100px !important;
+}
+
+
+
+
+/* Footer Section */
+
+.main-footer {
+    background-color: #fff;
+    border-top: 1px solid #eee;
+}
+
+.footerlogo {
+    color: #1090CB !important;
+}
+
+.footer-desc {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #666;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #555;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #1a99d5;
+}
+
+
+
+/* Social Icons Circle Style */
+
+.social-btn {
+    width: 42px;
+    height: 42px;
+    background-color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease-in-out;
+}
+
+
+
+/* Individual Hover Colors */
+
+.social-btn.fb:hover {
+    background-color: #1877F2;
+    color: #fff !important;
+    transform: translateY(-5px);
+}
+
+.social-btn.ig:hover {
+    background-color: #E4405F;
+    color: #fff !important;
+    transform: translateY(-5px);
+}
+
+.social-btn.tw:hover {
+    background-color: #1DA1F2;
+    color: #fff !important;
+    transform: translateY(-5px);
+}
+
+.social-btn.ln:hover {
+    background-color: #0077B5;
+    color: #fff !important;
+    transform: translateY(-5px);
+}
+
+
+
+/* Copyright section*/
+.footer-bottom-row {
+    border-top: 2px solid #eeeeee !important;
+    margin-top: 50px;
+    padding: inherit;
+}
+
+.footer-bottom-row p {
+    margin-bottom: 0;
+    letter-spacing: 0.5px;
+    color: #999999 !important;
+}
+
+
+
+
+/* Bell Animation*/
+@keyframes swing {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    50% {
+        transform: rotate(15deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+
+
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+
+    .navbar-nav {
+        padding-top: 20px;
+        text-align: center;
+    }
+
+    .nav-dot::before {
+        left: 50%;
+        margin-left: -3px;
+    }
+
+    .hero-section {
+        text-align: center;
+        padding-top: 100px;
+    }
+
+    .hero-text {
+        margin: 0 auto 30px;
+    }
+
+    .d-flex {
+        justify-content: center;
+    }
+
+    .patch {
+        display: none;
+    }
+
+    /* After Hero Section */
+
+    .services-info-section {
+        padding-top: 60px;
+        padding-bottom: 70px;
+    }
+
+    .main-heading {
+        font-size: 24px;
+    }
+
+    .service-icon-card {
+        margin-bottom: 15px;
+    }
+
+    /* Third Section Container */
+
+    .workflow-row {
+        margin-bottom: 80px;
+        text-align: center;
+    }
+
+    .icon-header {
+        justify-content: center;
+    }
+
+    .custom-card {
+        padding: 10% !important;
+    }
+
+
+    .blue-card h3 {
+        font-size: 20px !important;
+    }
+
+    .blue-card p {
+        font-size: 11px;
+    }
+
+
+    .light-card h3 {
+        font-size: 20px !important;
+    }
+
+    .light-card p {
+        font-size: 11px;
+    }
+
+    .purple-pos {
+        top: 20%;
+        right: 10%;
+    }
+
+    /* Footer Section */
+    .social-wrapper {
+        padding-right: 0;
+        justify-content: center;
+        width: 100%;
+        margin-top: 30px;
+    }
+
+    .main-footer .container {
+        text-align: center;
+    }
+
+    .social-wrapper {
+        justify-content: center;
+        margin-top: 20px;
+        width: 100%;
+    }
+
+    .footer-links {
+        padding-left: 0;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .subscription-form {
+        flex-direction: column;
+        background: transparent;
+        gap: 10px !important;
+        box-shadow: none;
+    }
+
+    .subscription-form .form-control {
+        border-radius: 10px;
+        background: white;
+    }
+
+    .btn-subscribe {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .floating-icon {
+        display: none;
+    }
+
+    .floating-bell {
+        display: none;
+    }
+
+    .newsletter-area h2 {
+        margin-top: 40px !important;
+        font-size: 24px;
+    }
+}
